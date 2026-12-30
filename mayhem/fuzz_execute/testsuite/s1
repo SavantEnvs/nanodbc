@@ -1,0 +1,1 @@
+select 1, 2.5, 'abc', null, x'0102';

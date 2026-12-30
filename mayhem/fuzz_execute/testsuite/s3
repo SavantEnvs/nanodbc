@@ -1,0 +1,1 @@
+create table q(a int, b text); insert into q values (1,'x'),(2,NULL); select * from q;
